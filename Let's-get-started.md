@@ -33,5 +33,5 @@ $ mkdir shared
 $ mkdir features 
 
 ```
-
+Now we can start installing Grunt then Bower.
 
